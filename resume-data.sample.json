@@ -1,0 +1,61 @@
+{
+  "name": "Jane Doe",
+  "email": "jane@example.com",
+  "phone": "+1 555 000 0000",
+  "location": "San Francisco, CA",
+  "linkedin": "https://linkedin.com/in/janedoe",
+  "github": "https://github.com/janedoe",
+  "website": "janedoe.dev",
+  "summary": "",
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "location": "San Francisco, CA",
+      "from": "Jan 2022",
+      "to": "Present",
+      "bullets": [
+        "Led migration of monolith to microservices, reducing p99 latency by 40%.",
+        "Owned billing integration (Stripe subscriptions, webhooks), growing MRR from $10K to $100K.",
+        "Mentored 3 junior engineers through weekly 1:1s and code review."
+      ]
+    },
+    {
+      "company": "Startup Inc",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "from": "Jun 2019",
+      "to": "Dec 2021",
+      "bullets": [
+        "Built OAuth integrations for 4 third-party platforms, expanding the product's marketplace reach.",
+        "Reduced DB query time by 60% via indexing and query optimization."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "Bachelor of Science in Computer Science",
+      "year": "2019"
+    }
+  ],
+  "skills": {
+    "backend": ["Node.js", "TypeScript", "Python", "REST", "GraphQL"],
+    "frontend": ["React.js", "Next.js", "HTML/CSS"],
+    "cloud": ["AWS", "Lambda", "S3", "Docker", "CI/CD"],
+    "databases": ["PostgreSQL", "MongoDB", "Redis"],
+    "ai": ["LangChain", "RAG", "OpenAI API"],
+    "integrations": ["Stripe", "OAuth2", "Shopify API"]
+  },
+  "awards": [
+    "Engineer of the Quarter — Acme Corp, Q3 2023"
+  ],
+  "languages": ["English", "Spanish"],
+  "projects": [
+    {
+      "name": "MyProject",
+      "description": "A short description of what the project does and where it lives.",
+      "link": "github.com/janedoe/myproject"
+    }
+  ]
+}
